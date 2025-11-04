@@ -20,7 +20,7 @@ const __dirname = path.resolve();
 
 app.use(
   cors({
-    origin: "http://localhost:5173", // your Vite frontend
+    origin: process.env.CLIENT_URL, // your Vite frontend
     credentials: true, // 🔥 allows cookies to be sent
   })
 );
